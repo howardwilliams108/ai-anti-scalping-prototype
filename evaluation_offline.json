@@ -1,0 +1,96 @@
+{
+  "mode": "offline",
+  "results": [
+    {
+      "case": "normal",
+      "expected_score": 0,
+      "actual_score": 0,
+      "expected_status": "NORMAL",
+      "actual_status": "NORMAL",
+      "expected_brief": "NOT_REQUIRED",
+      "actual_brief": "NOT_REQUIRED",
+      "expected_final": "NORMAL",
+      "actual_final": "NORMAL",
+      "policy": "POLICY-001",
+      "passed": true
+    },
+    {
+      "case": "limit boundary",
+      "expected_score": 0,
+      "actual_score": 0,
+      "expected_status": "NORMAL",
+      "actual_status": "NORMAL",
+      "expected_brief": "NOT_REQUIRED",
+      "actual_brief": "NOT_REQUIRED",
+      "expected_final": "NORMAL",
+      "actual_final": "NORMAL",
+      "policy": "POLICY-001",
+      "passed": true
+    },
+    {
+      "case": "limit violation",
+      "expected_score": 2,
+      "actual_score": 2.0,
+      "expected_status": "REVIEW_REQUIRED",
+      "actual_status": "REVIEW_REQUIRED",
+      "expected_brief": "AI_ASSISTED",
+      "actual_brief": "AI_ASSISTED",
+      "expected_final": "REJECTED",
+      "actual_final": "REJECTED",
+      "policy": "POLICY-001",
+      "passed": true
+    },
+    {
+      "case": "repeated attempts",
+      "expected_score": 1.5,
+      "actual_score": 1.5,
+      "expected_status": "UNCERTAIN",
+      "actual_status": "UNCERTAIN",
+      "expected_brief": "AI_ASSISTED",
+      "actual_brief": "AI_ASSISTED",
+      "expected_final": "CORRECTED",
+      "actual_final": "CORRECTED",
+      "policy": "POLICY-001",
+      "passed": true
+    },
+    {
+      "case": "combined signals",
+      "expected_score": 3.5,
+      "actual_score": 3.5,
+      "expected_status": "REVIEW_REQUIRED",
+      "actual_status": "REVIEW_REQUIRED",
+      "expected_brief": "AI_ASSISTED",
+      "actual_brief": "AI_ASSISTED",
+      "expected_final": "ESCALATED",
+      "actual_final": "ESCALATED",
+      "policy": "POLICY-001",
+      "passed": true
+    },
+    {
+      "case": "unknown policy",
+      "expected_score": 0,
+      "actual_score": 0.0,
+      "expected_status": "POLICY_REVIEW_REQUIRED",
+      "actual_status": "POLICY_REVIEW_REQUIRED",
+      "expected_brief": "ABSTAINED",
+      "actual_brief": "ABSTAINED",
+      "expected_final": "ESCALATED",
+      "actual_final": "ESCALATED",
+      "policy": null,
+      "passed": true
+    },
+    {
+      "case": "limited book",
+      "expected_score": 2,
+      "actual_score": 2.0,
+      "expected_status": "REVIEW_REQUIRED",
+      "actual_status": "REVIEW_REQUIRED",
+      "expected_brief": "AI_ASSISTED",
+      "actual_brief": "AI_ASSISTED",
+      "expected_final": "REJECTED",
+      "actual_final": "REJECTED",
+      "policy": "POLICY-002",
+      "passed": true
+    }
+  ]
+}
