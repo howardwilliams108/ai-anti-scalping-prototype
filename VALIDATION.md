@@ -139,3 +139,35 @@ Crop unrelated terminal paths, browser information and personal data where pract
 Reviewer identity is simulated, not authenticated. Audit and review state are held in session memory. Synthetic policies and weights are not Games Workshop production rules. No real orders, payments, production traffic, or real-world fairness and detection accuracy were evaluated. Human review decisions are simulated outcomes, not actual customer actions.
 
 Before submission, review the documentation against the implementation, add evidence files, publish the repository and verify setup from a fresh clone. Record the actual repository and demonstration access in the final PDF.
+
+## Fresh-Clone Reproducibility Testing
+
+**Date:** December 6, 2026
+
+The published GitHub repository was cloned into a separate directory and tested using a newly created Python virtual environment.
+
+The initial dependency installation failed because of Windows path length limitations. The issue was resolved by cloning the repository into a shorter directory outside OneDrive. No source-code changes were required.
+
+### Validation Results
+
+| Test | Result | Status |
+|---|---|---|
+| Dependency installation | Successful | PASS |
+| Automated unit tests | 27/27 passed | PASS |
+| Offline evaluation | 7/7 passed | PASS |
+| Successful transactions | 100/100 | PASS |
+| Processing reliability | 100% | PASS |
+| Transactions within 2 seconds | 100% | PASS |
+| Average response time | 0.000029 seconds | PASS |
+| Maximum response time | 0.000138 seconds | PASS |
+| NR-01: Response time | Target satisfied | PASS |
+| NR-02: Reliability | Target satisfied | PASS |
+| Streamlit application | Successfully launched | PASS |
+| Rule-based review brief | RULE_BASED | PASS |
+| UML rendering on GitHub | 4/4 diagrams | PASS |
+
+### Conclusion
+
+The fresh-clone testing demonstrates that the core prototype can be installed and executed independently from the original development environment without enabling Gemini.
+
+The benchmark measures local, sequential backend processing using synthetic data. These results do not establish production scalability, real-world detection accuracy or external API performance.

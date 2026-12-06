@@ -146,6 +146,20 @@ pytest.ini              Test configuration
 
 Supporting documents: [Validation record](VALIDATION.md), [model card](model_card.md), and [AI collaboration record](ai_interactions.md).
 
+
+### Windows Installation Troubleshooting
+
+If dependency installation fails because of Windows path length limitations, clone the repository into a shorter directory outside OneDrive:
+
+```powershell
+cd $HOME
+git clone https://github.com/howardwilliams108/ai-anti-scalping-prototype.git gw-verify
+cd gw-verify
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+This solution was successfully verified during fresh-clone testing on December 6, 2026. No changes to the prototype source code were required.
 ## Limitations
 
 - No affiliation with Games Workshop or connection to its live store, inventory or payment systems.
