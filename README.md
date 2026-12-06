@@ -168,6 +168,13 @@ This solution was successfully verified during fresh-clone testing on December 6
 - Audit history and status are held in memory and do not survive a server restart.
 - External escalation, production load testing and population-level fairness evaluation are outside the prototype.
 
-## Repository and contribution status
+## Repository And License
 
-The GitHub URL, license and contribution guidelines will be added once the developer selects a license and publishes the repository. Before publication, review the code and documentation, exclude secrets and virtual environments, and use only synthetic or authorized evidence.
+The prototype is published on GitHub under the MIT License.
+
+- [GitHub Repository](https://github.com/howardwilliams108/ai-anti-scalping-prototype)
+- [MIT License](LICENSE)
+- [Contribution Guidelines](CONTRIBUTING.md)
+- [Validation Evidence](evidence/screenshots/)
+
+Contributors must use synthetic or authorized data and must not publish credentials or confidential information.

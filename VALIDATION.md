@@ -1,7 +1,7 @@
 # Prototype Validation
 
 Games Workshop AI-Assisted Anti-Scalping Purchase Protection System  
-CEN4010 | Local validation: December 5, 2026
+CEN4010 | Local validation: December 5-6, 2026
 
 ## 1. Results at a glance
 
@@ -114,33 +114,40 @@ Command: `python benchmark.py`. Workload: 100 sequential synthetic launch-box or
 
 Processing success here means the analysis returned without an exception; it does not establish correctness of every benchmark result. Functional correctness is checked separately by the tests and evaluation harness. No concurrent or production workload was measured.
 
-## 6. Evidence index
+## 6. Evidence Index
 
-Suggested repository location: `evidence/screenshots/`. The filenames below are proposed names for the screenshots collected during local testing; copy the actual screenshots there before publishing. This document does not itself include or verify the presence of those files.
+All 15 validation screenshots are published in
+[evidence/screenshots/](evidence/screenshots/).
 
-| Evidence | Suggested filename |
+| Evidence | Filename |
 |---|---|
-| Unit tests and offline evaluation | automated_validation.png |
-| Normal order | demo_01_normal_purchase.png |
-| Limit violation and brief | demo_02_purchase_limit_violation.png; demo_02_rule_based_review_brief.png |
-| Rejection audit | demo_02_human_rejection.png |
-| Uncertain order and correction | demo_03_uncertain_purchase.png; demo_03_human_correction.png |
-| Missing policy and escalation | demo_04_policy_abstention_escalation.png |
-| Fallback | gemini_fallback_validation.png |
-| Independent API success | gemini_api_verification.png |
-| Live multi-indicator brief | gemini_live_integration_success.png |
-| Live single-indicator brief | gemini_prompt_reliability.png |
-| Benchmark | quality_attribute_benchmark.png |
+| Automated validation | automated_validation.png |
+| Normal order | demo_01_normal_purchase.webp |
+| Purchase-limit violation | demo_02_purchase_limit_violation.webp |
+| Rule-based review brief | demo_02_rule_based_review_brief.webp |
+| Human rejection | demo_02_human_rejection.webp |
+| Uncertain order | demo_03_uncertain_purchase.webp |
+| Human correction | demo_03_human_correction.webp |
+| Policy abstention and escalation | demo_04_policy_abstention_escalation.webp |
+| Unknown policy | demo_04_unknown_policy.webp |
+| Gemini fallback | gemini_fallback_validation.webp |
+| Live Gemini integration | gemini_live_integration_success.webp |
+| Prompt reliability | gemini_prompt_reliability.webp |
+| Quality attribute benchmark | quality_attribute_benchmark.webp |
+| Fresh-clone validation | fresh_clone_validation.webp |
+| Fresh-clone Streamlit | fresh_clone_streamlit.webp |
 
-Crop unrelated terminal paths, browser information and personal data where practical. Do not publish API keys or private stakeholder correspondence.
+Do not publish API keys, confidential information, real customer data or private stakeholder correspondence.
 
 ## 7. Remaining limitations and release checks
 
-Reviewer identity is simulated, not authenticated. Audit and review state are held in session memory. Synthetic policies and weights are not Games Workshop production rules. No real orders, payments, production traffic, or real-world fairness and detection accuracy were evaluated. Human review decisions are simulated outcomes, not actual customer actions.
+The repository has been published on GitHub. Fresh-clone installation, testing and local execution were successfully verified on December 6, 2026.
+The repository URL and demonstration instructions are included in the final Solution Design Report.
 
-Before submission, review the documentation against the implementation, add evidence files, publish the repository and verify setup from a fresh clone. Record the actual repository and demonstration access in the final PDF.
+- [GitHub Repository](https://github.com/howardwilliams108/ai-anti-scalping-prototype)
+- [Validation Evidence](evidence/screenshots/)
 
-## Fresh-Clone Reproducibility Testing
+## 8. Fresh-Clone Reproducibility Testing
 
 **Date:** December 6, 2026
 

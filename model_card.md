@@ -1,7 +1,7 @@
 # Model Card — Risk Analysis and Review Assistant
 
 **Project:** Games Workshop AI-Assisted Anti-Scalping Purchase Protection System  
-**Course:** CEN4010 | **Validation date:** December 5, 2026
+**Course:** CEN4010 | **Validation date:** December 5-6, 2026
 
 ## 1. Intended use
 
@@ -47,6 +47,10 @@ The assistant cannot modify purchase rules, risk scores, transaction statuses or
 | Live Gemini: ORD-106 | AI_ASSISTED; score 1.5; only repeated attempts included |
 | External dependency failure | FALLBACK preserved original evidence and review status |
 | Local backend benchmark | 100/100 synthetic orders processed; all within 2 seconds |
+| Fresh-clone unit testing | 27/27 passed in a clean Python virtual environment |
+| Fresh-clone offline evaluation | 7/7 passed using an injected client |
+| Fresh-clone backend benchmark | 100/100 orders processed; NR-01 and NR-02 passed |
+| Fresh-clone Streamlit | Successfully executed without Gemini |
 
 Guardrail tests include empty responses, unsupported or duplicate IDs, missing IDs, invalid ID types, unexpected JSON structures, API exceptions and abstention without a model call. The initial Gemini model returned HTTP 404; changing the environment configuration resolved the availability problem without changing the source code or weakening validation.
 
