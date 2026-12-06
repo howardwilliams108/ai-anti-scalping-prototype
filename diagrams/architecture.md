@@ -156,7 +156,7 @@ sequenceDiagram
     S->>S: Validate fields and reject duplicate ID
     alt Invalid or duplicate order
         S-->>UI: ValueError
-        Note over UI: Display error; no new result
+        Note over UI: Display error, no new result
     else Valid order
         S->>S: Record ORDER_VALIDATED
         S->>P: get_policy(product_id)
@@ -180,7 +180,7 @@ sequenceDiagram
                 opt Gemini enabled
                     A->>G: Prompt with triggered evidence
                     G-->>A: Response text or error
-                    Note over A: Validate integer IDs; fallback on failure
+                    Note over A: Validate integer IDs, fallback on failure
                 end
                 A-->>UI: Render local facts in selected or default order
             end
