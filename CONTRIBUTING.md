@@ -2,7 +2,7 @@
 
 This independent academic prototype demonstrates AI-assisted anti-scalping purchase protection using synthetic data. Contributions should preserve its deterministic risk analysis, evidence grounding and human review workflow.
 
-## Getting started
+## Getting Started
 
 1. Fork or clone the repository.
 2. Follow the environment setup instructions in `README.md`.
@@ -21,7 +21,7 @@ python benchmark.py
 
 Use `python -m streamlit run app.py` to manually verify affected workflows. Live Gemini testing is optional and requires the configuration described in `README.md`. Do not report an offline test-client result as a live API result.
 
-## Development guidelines
+## Development Guidelines
 
 - Keep modules focused and use clear names and readable Python code.
 - Preserve policy-based purchase limits, explainable risk indicators and human decision authority.
@@ -30,7 +30,7 @@ Use `python -m streamlit run app.py` to manually verify affected workflows. Live
 - Update architecture diagrams and validation documentation when behavior changes.
 - Use descriptive commit messages and avoid unrelated changes in the same commit.
 
-## Data, security and responsible AI
+## Data, Security and Responsible AI
 
 - Use synthetic transactions and policies only. Do not include real customer information or proprietary retailer data.
 - Never commit API keys, credentials, local environment files or other secrets. Configure Gemini using environment variables.
